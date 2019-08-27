@@ -58,4 +58,4 @@ public ListNode detectCycle(ListNode mHead) {
 
 **画图代数算一下：**
 
-![](https://user-gold-cdn.xitu.io/2019/8/27/16cd1c1bc05bf7fe?w=814&h=696&f=png&s=101353)
+![](https://raw.githubusercontent.com/JackLee-pro/algorithm_plus/master/pictures/hxlb2.png)
